@@ -1,0 +1,23 @@
+{
+  "repo": "midori-mdx-full-setup",
+  "product": "Midori MDX",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-34",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "midori-mdx",
+    "midori-mdx-windows",
+    "ai-desktop",
+    "llm-tools",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Midori MDX Windows Setup",
+  "preview_image": "banner.png"
+}
